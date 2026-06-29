@@ -7,7 +7,7 @@ Gotov responzivni web predložak za adaptacije, građevinu i završne radove. Vi
 - `index.html` s kompletnim landing page sadržajem
 - `styles.css` s premium vizualnim stilom i mobilnim breakpointima
 - `script.js` za mobilni meni i demo lead formu
-- lokalni hero vizual u `assets/hero-renovation.png`
+- lokalni hero vizual u `assets/hero-renovation.svg`
 
 ## Sekcije
 
