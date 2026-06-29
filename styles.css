@@ -330,7 +330,6 @@ h3 {
 .intro p:last-child,
 .split p,
 .contact-copy p,
-.price-card p,
 .service-card p,
 .faq p {
   color: var(--muted);
@@ -582,73 +581,6 @@ h3 {
   text-transform: uppercase;
 }
 
-.pricing-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 22px;
-}
-
-.price-card {
-  min-height: 430px;
-  padding: 32px;
-  border-radius: 34px;
-  background: rgba(255, 250, 242, 0.72);
-  box-shadow: var(--shadow);
-}
-
-.price-card.featured {
-  color: #fff;
-  background: linear-gradient(145deg, #bd6541, #6f342c);
-}
-
-.price-card.featured p {
-  color: rgba(255, 255, 255, 0.76);
-}
-
-.price-card strong {
-  display: block;
-  margin: 34px 0 30px;
-  color: var(--wine);
-  font-family: "Instrument Serif", Georgia, serif;
-  font-size: clamp(42px, 5vw, 70px);
-  font-weight: 400;
-  line-height: 0.9;
-}
-
-.price-card.featured strong {
-  color: #fff;
-}
-
-.price-card ul {
-  display: grid;
-  gap: 12px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.price-card li::before {
-  content: "✓ ";
-  color: var(--clay);
-  font-weight: 900;
-}
-
-.featured li::before {
-  color: #ffd0ad;
-}
-
-.badge {
-  display: inline-block;
-  margin-bottom: 22px;
-  color: var(--ink);
-  background: #fff;
-  border-radius: 999px;
-  padding: 8px 12px;
-  font-size: 11px;
-  font-weight: 900;
-  text-transform: uppercase;
-}
-
 .faq {
   display: grid;
   grid-template-columns: 0.7fr 1.3fr;
@@ -802,8 +734,7 @@ textarea {
   }
 
   .services-grid,
-  .project-gallery,
-  .pricing-grid {
+  .project-gallery {
     grid-template-columns: 1fr;
   }
 
@@ -860,7 +791,6 @@ textarea {
   }
 
   .service-card,
-  .price-card,
   details,
   .lead-form {
     border-radius: 24px;

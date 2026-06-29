@@ -16,7 +16,6 @@ Gotov responzivni web predložak za adaptacije, građevinu i završne radove. Vi
 - usluge
 - portfolio prikaz radova
 - proces izvedbe
-- prodajni paketi
 - FAQ
 - kontakt forma
 
